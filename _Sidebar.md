@@ -2,5 +2,7 @@
 
 - _Introduction_:   
 [**About gbXML**](About-gbXML)  
+
+- _Examples_:   
 [**Export-Import example**](Export-Import)  
 [**gbXML Viewer**](gbXML-viewer)
