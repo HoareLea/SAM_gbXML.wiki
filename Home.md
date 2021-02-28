@@ -2,7 +2,7 @@
 
 ## So - what is SAM_gbXML? ![SAM_gbXML](https://github.com/HoareLea/SAM_gbXML/blob/master/Grasshopper/SAM.Analytical.Grasshopper.gbXML/Resources/SAM_gbXML.png)
 
-It is a toolkit that allows connecting SAM, GH with Excel.
+It is a toolkit that allows exporting gbXML 6.0.01 - [Schema](https://www.gbxml.org/).
 To install SAM just download and run [SAM Installer](https://github.com/HoareLea/SAM_Deploy/releases)
 
 ## Getting Started
