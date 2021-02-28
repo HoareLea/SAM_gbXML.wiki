@@ -1,5 +1,5 @@
 ### gbXML Viewers Ladybug-Tools Spider
-I am part to Ladybug Tools team and was working on online viewer.   
+Together with [Theo Armour](https://github.com/theo-armour) I am part of the LadybugTools team and working on viewer.   
    
 
 ***
