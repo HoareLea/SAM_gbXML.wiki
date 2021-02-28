@@ -9,5 +9,13 @@ I am part to Ladybug Tools team and was working on online viewer.
 
 ***
 
-<a href="https://www.ladybug.tools/spider-gbxml-tools/spider-gbxml-viewer"><img src="https://user-images.githubusercontent.com/26113670/109432941-91888300-7a05-11eb-88de-30f9c1195e91.png" target="_blank" align="left" hspace="10" vspace="6" height="200"></a> Click [here](https://www.ladybug.tools/spider-gbxml-tools/spider-gbxml-viewer) to view latest 'Maevia'. This was our next generation file that allow much larger model to load and view. Of course here is also a [UserGuide Video](https://www.youtube.com/watch?v=6S9-4qInodg).
+<a href="https://www.ladybug.tools/spider-gbxml-tools/spider-gbxml-viewer"><img src="https://user-images.githubusercontent.com/26113670/109432941-91888300-7a05-11eb-88de-30f9c1195e91.png" target="_blank" align="left" hspace="5" vspace="5" height="200"></a> Click [here](https://www.ladybug.tools/spider-gbxml-tools/spider-gbxml-viewer) to view latest 'Maevia'. This was our next generation file that allow much larger model to load and view. Of course here is also a [UserGuide Video](https://www.youtube.com/watch?v=6S9-4qInodg). Thanks to [Michalina](https://github.com/michalinadengusiak) for amazing contribution. 
+<br>
+<br>
+<br>
+<br>
+*** 
+
+<a href="https://www.ladybug.tools/spider-2020/spider-gbxml-viewer/"><img src="https://user-images.githubusercontent.com/26113670/109433646-5be59900-7a09-11eb-9b83-1c92f9a6f3ac.png" target="_blank" align="left" hspace="10" vspace="6" height="200"></a> Latest edition Spider 2020
+
 
