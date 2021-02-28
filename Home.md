@@ -2,10 +2,11 @@
 
 ## So - what is SAM_gbXML? ![SAM_gbXML](https://github.com/HoareLea/SAM_gbXML/blob/master/Grasshopper/SAM.Analytical.Grasshopper.gbXML/Resources/SAM_gbXML.png)
 
-It is a toolkit that allows exporting gbXML 6.0.01 - [Schema](https://www.gbxml.org/).
-To install SAM just download and run [SAM Installer](https://github.com/HoareLea/SAM_Deploy/releases)
+To install SAM just download and run [SAM Installer](https://github.com/HoareLea/SAM_Deploy/releases) otherwise rebuild using VS [SAM](https://github.com/HoareLea/SAM) and [SAM_gbXML](https://github.com/HoareLea/SAM_gbXML)
 
 ## Getting Started
-* [Export-Import](Export-Import)
+* [About gbXML](About-gbXML)  
+* [Export-Import example](Export-Import)  
+* [gbXML Viewer](gbXML-viewer)
 
 
