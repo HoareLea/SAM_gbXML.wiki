@@ -2,7 +2,7 @@
 
 ## So - what is SAM_gbXML? ![SAM_gbXML](https://github.com/HoareLea/SAM_gbXML/blob/master/Grasshopper/SAM.Analytical.Grasshopper.gbXML/Resources/SAM_gbXML.png)
 
-To install SAM just download and run [SAM Installer](https://github.com/HoareLea/SAM_Deploy/releases) otherwise rebuild using VS [SAM](https://github.com/HoareLea/SAM) and [SAM_gbXML](https://github.com/HoareLea/SAM_gbXML)
+To install SAM just download and run [SAM Installer](https://github.com/HoareLea/SAM_Deploy/releases), otherwise rebuild it using Visual Studio (VS) [SAM](https://github.com/HoareLea/SAM) and [SAM_gbXML](https://github.com/HoareLea/SAM_gbXML)
 
 ## Getting Started
 * [About gbXML](About-gbXML)  
